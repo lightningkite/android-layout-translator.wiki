@@ -38,3 +38,7 @@ If you want to support a new attribute or translate more complex things, check o
 - [layouts.html.yaml](https://github.com/lightningkite/android-layout-translator/blob/master/android-runtime/src/main/equivalents/ts/layouts.html.yaml)
 
 There are very few things done with custom code - almost all of the translation details are implemented within these two files.  More documentation of the format will be added as requested.
+
+## Supporting the views in code using Khrysalis
+
+If you wish to use Khrysalis for code on your views, you can take a look on the Khrysalis Wiki for more information about code translations.
